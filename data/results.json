@@ -1,0 +1,482 @@
+[
+    {
+        "id": "43344082",
+        "title": "Gemini Robotics",
+        "url": "https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/",
+        "score": 933,
+        "by": "meetpateltech",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации — Gemini Robotics, но нет описания, поэтому сложно сделать выводы.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Название",
+            "score": 1,
+            "reason": "Недостаточно информации для анализа, основной критерий — отсутствие описания."
+        }
+    },
+    {
+        "id": "11305527",
+        "title": "Google Puts Boston Dynamics Up for Sale in Robotics Retreat",
+        "url": "http://www.bloomberg.com/news/articles/2016-03-17/google-is-said-to-put-boston-dynamics-robotics-unit-up-for-sale",
+        "score": 830,
+        "by": "doener",
+        "description": "",
+        "analysis": {
+            "summary": "Новость о том, что Google выставляет Boston Dynamics на продажу.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой новостную информацию о сделке, без детального анализа технологий или полезности проекта."
+        }
+    },
+    {
+        "id": "49111237",
+        "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+        "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+        "score": 620,
+        "by": "ai2027",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации указывает на то, что компания Gemini Robotics представила обновленную версию своего робота, которая обладает целостной интеллектуальной системой, позволяющей роботу обрабатывать информацию с различных частей тела.",
+            "technologies": "Неизвестно",
+            "usefulness": "Чем полезен проект не указано в названии.",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой новость о робототехническом проекте, но не содержит подробностей о технологиях или конкретных преимуществах проекта."
+        }
+    },
+    {
+        "id": "44240302",
+        "title": "Launch HN: Vassar Robotics (YC X25) – $219 robot arm that learns new skills",
+        "url": "",
+        "score": 580,
+        "by": "charleszyong",
+        "description": "Hi HN — I’m Charles from Vassar Robotics (<a href=\"https:&#x2F;&#x2F;vassarrobotics.com&#x2F;\">https:&#x2F;&#x2F;vassarrobotics.com&#x2F;</a> - not much there but you can order the robot at <a href=\"https:&#x2F;&#x2F;shop.vassarrobotics.com&#x2F;products&#x2F;navrim-robot-that-learns-skills-in-30-minutes\">https:&#x2F;&#x2F;shop.vassarrobotics.com&#x2F;products&#x2F;navrim-robot-that-l...</a>)<p>Edit: the entire run sold out thanks to HN today—thank you all! And sorry to anyone who missed out. You can get in on the next batch here: <a href=\"https:&#x2F;&#x2F;vassarrobotics.com&#x2F;newsletter\">https:&#x2F;&#x2F;vassarrobotics.com&#x2F;newsletter</a>.<p>We are bringing an upgraded version of the long beloved SO-101 robot arms to a $219 price point with improved mechanical design and added intelligence. See what it can do here: <a href=\"https:&#x2F;&#x2F;youtube.com&#x2F;shorts&#x2F;xNyPKJZI400\" rel=\"nofollow\">https:&#x2F;&#x2F;youtube.com&#x2F;shorts&#x2F;xNyPKJZI400</a> (demos are sped up as shown in the video)<p>I’ve spent a few years building RC planes (<a href=\"https:&#x2F;&#x2F;cyo.ng&#x2F;hangar&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cyo.ng&#x2F;hangar&#x2F;</a>) and micro gas turbines (<a href=\"https:&#x2F;&#x2F;set.mit.edu\" rel=\"nofollow\">https:&#x2F;&#x2F;set.mit.edu</a>), and I’ve always wished hardware were cheaper so more people could experiment.<p>I’m now launching a $219 desktop robot-arm kit that keeps LeRobot SO-101’s kinematics, swaps key parts for sturdier, more precise SLA prints, and adds two integrated 480 p cameras. After plenty of supplier haggling, the whole kit costs less than the twelve servos alone. I’ll release the updated mechanical design under an MIT license by June 30.<p>On the software side, I&#x27;ll also release an MIT-licensed MCP server by June 30 that exposes the local robot policy as tools for agentic LLMs (Opus 4, o3, etc.) to use in long-horizon tasks. Here&#x27;s how it works: You can teach the robot new skills through teleoperation. During inference, you simply talk to the agentic LLM using natural language instructions. The LLM then calls the local robot policy through MCP, automatically decomposing your high-level requests into executable robot commands.<p>Thanks to the LeRobot community for making such an amazing robot accessible. If you’ve contributed to the LeRobot GitHub repo, email hello@vassarrobotics.com for a 20% discount coupon as a small thank-you.<p>I’d love your feedback! Beyond manufacturing, cleaning up the codebase, and writing docs, I’m considering: a force-controlled gripper, a parallel-jaw gripper, an extra wrist DOF (matching the new Trossen and ARX arms), full force feedback on the leader arm (though that may triple the price), a more affordable version with lower resolution each joint, and a longer-reach variant. Which of these—or something else—would be most useful to you?<p>You can order it here if you want: <a href=\"https:&#x2F;&#x2F;shop.vassarrobotics.com&#x2F;products&#x2F;navrim-robot-that-learns-skills-in-30-minutes\">https:&#x2F;&#x2F;shop.vassarrobotics.com&#x2F;products&#x2F;navrim-robot-that-l...</a>. (Edit: sold out! You can get in on the next batch here: <a href=\"https:&#x2F;&#x2F;vassarrobotics.com&#x2F;newsletter\">https:&#x2F;&#x2F;vassarrobotics.com&#x2F;newsletter</a>. I hope we can have your business in the future.)<p>Looking forward to any and all comments!<p>---<p>Edit: A quick explanation regarding shipping times (as stated on our shop page):<p>• The first batch of 20 units, which will be shipped by June 30, is sold out.<p>• The second batch of 100 units will be shipped by July 15 (unassembled kits) and July 21 (assembled units). The order limit is to ensure we can ship on time and maintain high quality.<p>For those who have already placed orders: I will reach out individually to ask if you would like to receive weekly progress updates from now until the shipping date.",
+        "analysis": {
+            "summary": "Автор представляет Vassar Robotics, производителя робота-руки SO-101, который обновлен до более доступной цены в $219. Робот оснащен улучшенной механикой, двумя камерами и способен обучаться новым навыкам. Проект также включает разработку API для взаимодействия с агентными LLMs.",
+            "technologies": "Улучшенная механика, камеры, API для агентных LLMs, MIT лицензия",
+            "usefulness": "Полезен для экспериментов и обучения новых навыков роботу, а также для интеграции с искусственным интеллектом.",
+            "category": "Реальный проект",
+            "score": 5,
+            "reason": "Проект представляет собой интересный реальный продукт с потенциалом для использования в различных областях, включая образование и исследование."
+        }
+    },
+    {
+        "id": "48974454",
+        "title": "Xiaomi-Robotics-1",
+        "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+        "score": 528,
+        "by": "ilreb",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации 'Xiaomi-Robotics-1' не содержит описания, поэтому сложно сделать выводы о содержании.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Название",
+            "score": 1,
+            "reason": "Недостаточно информации для анализа. Публикация содержит только название, без описания или дополнительной информации."
+        }
+    },
+    {
+        "id": "44584372",
+        "title": "Ex-Waymo engineers launch Bedrock Robotics to automate construction",
+        "url": "https://techcrunch.com/2025/07/16/ex-waymo-engineers-launch-bedrock-robotics-with-80m-to-automate-construction/",
+        "score": 518,
+        "by": "boulos",
+        "description": "Company announcement: <a href=\"https:&#x2F;&#x2F;bedrockrobotics.com&#x2F;news&#x2F;introducing-bedrock-robotics\" rel=\"nofollow\">https:&#x2F;&#x2F;bedrockrobotics.com&#x2F;news&#x2F;introducing-bedrock-robotic...</a>",
+        "analysis": {
+            "summary": "Ex-Waymo инженеры создали Bedrock Robotics для автоматизации строительства.",
+            "technologies": "Неизвестно",
+            "usefulness": "Полезен для повышения эффективности строительства с помощью автоматизации.",
+            "category": "Реальный проект",
+            "score": 1,
+            "reason": "Информация о технологии и конкретных технологиях не предоставлена, поэтому оценка снижена."
+        }
+    },
+    {
+        "id": "48832212",
+        "title": "Mistral's Robostral Navigate: a state of the art robotics navigation model",
+        "url": "https://mistral.ai/news/robostral-navigate/",
+        "score": 488,
+        "by": "ottomengis",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации указывает на то, что речь идет о модели навигации роботов под названием Robostral Navigate, разработанной компанией Mistral. Однако, отсутствует подробная информация о содержании публикации.",
+            "technologies": "Неизвестно",
+            "usefulness": "Чем полезен проект неизвестно",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Отсутствие подробной информации делает трудным определение полезности проекта и его категории."
+        }
+    },
+    {
+        "id": "24207424",
+        "title": "Open Problems in Robotics",
+        "url": "https://scottlocklin.wordpress.com/2020/07/29/open-problems-in-robotics/",
+        "score": 436,
+        "by": "haltingproblem",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации \"Open Problems in Robotics\" не предоставляет достаточной информации для краткого описания содержания.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Исследование",
+            "score": 3,
+            "reason": "Название указывает на исследовательский характер публикации, но не содержит информации о содержании."
+        }
+    },
+    {
+        "id": "44158353",
+        "title": "Ask HN: How do I learn robotics in 2025?",
+        "url": "",
+        "score": 408,
+        "by": "srijansriv",
+        "description": "i wish to make something. it should be more accessible than ever and the next thing but only the tech giants seem to capture most of the conversation.",
+        "analysis": {
+            "summary": "Публикация на HN о том, как начать изучение робототехники в 2025 году, с акцентом на доступность и возможность создания чего-то нового, отличного от проектов крупных технологических компаний.",
+            "technologies": "Неизвестно",
+            "usefulness": "Публикация может быть полезна для тех, кто хочет начать изучение робототехники и ищет пути для создания собственных проектов.",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой обсуждение на форуме, которое не является конкретным проектом или исследованием, а скорее общую тему для дискуссии."
+        }
+    },
+    {
+        "id": "8495786",
+        "title": "My adventures in CNC robotics",
+        "url": "http://lcamtuf.coredump.cx/rstory/",
+        "score": 390,
+        "by": "zaroth",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации не предоставляет достаточной информации для составления краткого описания.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Недостаточно информации для более точной оценки. Название не дает представления о содержании публикации."
+        }
+    },
+    {
+        "id": "28906333",
+        "title": "Open-sourcing the MuJoCo physics simulator for robotics",
+        "url": "https://deepmind.com/blog/announcements/mujoco",
+        "score": 362,
+        "by": "stokaasto",
+        "description": "",
+        "analysis": {
+            "summary": "Публикация о том, что MuJoCo, физический симулятор для робототехники, был открыт для открытого использования.",
+            "technologies": "MuJoCo",
+            "usefulness": "Полезен для исследователей и разработчиков в области робототехники, так как позволяет проводить моделирование и тестирование алгоритмов управления роботов.",
+            "category": "Реальный проект",
+            "score": 4,
+            "reason": "Инженерная разработка, связанная с робототехникой, что делает её интересной для специалистов в этой области."
+        }
+    },
+    {
+        "id": "19123506",
+        "title": "Modern Robotics: Mechanics, Planning, and Control – Free Textbook (2017)",
+        "url": "http://hades.mech.northwestern.edu/index.php/Modern_Robotics",
+        "score": 358,
+        "by": "n-izem",
+        "description": "",
+        "analysis": {
+            "summary": "Текстbook по робототехнике, включающий разделы о механике, планировании и управлении роботами.",
+            "technologies": "Неизвестно",
+            "usefulness": "Полезен для студентов и специалистов в области робототехники, желающих углубиться в теорию и практику создания и управления роботами.",
+            "category": "Учебный материал",
+            "score": 3,
+            "reason": "Публикация представляет собой учебник, который может быть полезен для обучения и саморазвития в области робототехники, но не является новой инженерной разработкой или реальным проектом."
+        }
+    },
+    {
+        "id": "22629023",
+        "title": "The End of Starsky Robotics",
+        "url": "https://medium.com/starsky-robotics-blog/the-end-of-starsky-robotics-acb8a6a8a5f5",
+        "score": 357,
+        "by": "stefan8r",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации 'The End of Starsky Robotics' не предоставляет достаточной информации для краткого описания содержания.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Название публикации не содержит информации о содержании, что делает оценку сложной. Предполагается, что это может быть новость о завершении работы компании Starsky Robotics."
+        }
+    },
+    {
+        "id": "9955435",
+        "title": "Autonomous Weapons: An Open Letter from AI and Robotics Researchers",
+        "url": "http://futureoflife.org/AI/open_letter_autonomous_weapons#",
+        "score": 305,
+        "by": "espadrine",
+        "description": "",
+        "analysis": {
+            "summary": "Открытая петиция от исследователей ИИ и робототехники, направленная против создания автономных военных оружий, которые могут действовать без прямого контроля человека.",
+            "technologies": "Неизвестно",
+            "usefulness": "Призывает к обсуждению и регулированию технологий автономного вооружения, чтобы предотвратить их разрушительное воздействие.",
+            "category": "Исследование",
+            "score": 3,
+            "reason": "Публикация представляет собой исследовательский документ, призывающий к обсуждению и регулированию технологий, что важно для развития этических норм в области ИИ и робототехники."
+        }
+    },
+    {
+        "id": "42633805",
+        "title": "Robotics 101 at UMich: Applied numerical linear algebra as intro linear algebra",
+        "url": "https://robotics.umich.edu/academics/courses/course-offerings/rob101-fall-2020/",
+        "score": 296,
+        "by": "jamesliudotcc",
+        "description": "",
+        "analysis": {
+            "summary": "Название статьи указывает на курс по робототехнике в университете Мичигана, который начинается с численного линейного алгебра, что является основой для понимания линейной алгебры.",
+            "technologies": "Неизвестно",
+            "usefulness": "Полезен для студентов, начинающих изучать робототехнику, так как линейная алгебра является важной математической основой для многих аспектов робототехники.",
+            "category": "Учебный материал",
+            "score": 1,
+            "reason": "Публикация описывает учебный курс, который предназначен для студентов, а не для профессионалов или общественности."
+        }
+    },
+    {
+        "id": "25608932",
+        "title": "Getting Started in Robotics",
+        "url": "https://allshire.org/getting-started-robotics/",
+        "score": 280,
+        "by": "networdtwo",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации 'Getting Started in Robotics' не предоставляет достаточной информации для краткого описания содержания.",
+            "technologies": "Неизвестно",
+            "usefulness": "Чем полезен проект не определено",
+            "category": "Учебный материал",
+            "score": 1,
+            "reason": "Название не дает информации о содержании публикации, что делает ее нерелевантной для анализа как реального проекта или новостной статьи."
+        }
+    },
+    {
+        "id": "30099347",
+        "title": "Robotics 501: Mathematics for Robotics",
+        "url": "https://github.com/michiganrobotics/rob501",
+        "score": 278,
+        "by": "rg111",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации указывает на то, что она может быть учебным материалом или частью курса, посвященного математике для робототехники.",
+            "technologies": "Неизвестно",
+            "usefulness": "Полезен для студентов и специалистов, изучающих математические основы робототехники.",
+            "category": "Учебный материал",
+            "score": 1,
+            "reason": "Название не содержит информации о конкретном проекте или разработке, что указывает на то, что это скорее учебный материал."
+        }
+    },
+    {
+        "id": "46199411",
+        "title": "Kroger acknowledges that its bet on robotics went too far",
+        "url": "https://www.grocerydive.com/news/kroger-ocado-close-automated-fulfillment-centers-robotics-grocery-ecommerce/805931/",
+        "score": 276,
+        "by": "JumpCrisscross",
+        "description": "",
+        "analysis": {
+            "summary": "Краткое описание",
+            "technologies": "Неизвестно",
+            "usefulness": "Чем полезен проект",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой новость о том, что компания Kroger признала ошибку в своем инвестиционном решении в области робототехники, что не дает возможности оценить конкретные технологии или полезность проекта."
+        }
+    },
+    {
+        "id": "43331358",
+        "title": "America Is Missing The New Labor Economy – Robotics Part 1",
+        "url": "https://semianalysis.com/2025/03/11/america-is-missing-the-new-labor-economy-robotics-part-1/",
+        "score": 268,
+        "by": "lasermatts",
+        "description": "",
+        "analysis": {
+            "summary": "Статья обсуждает отсутствие в США новых рабочих мест в сфере робототехники и автоматизации.",
+            "technologies": "Неизвестно",
+            "usefulness": "Рассказывает о проблеме недостатка рабочих мест в робототехнике в США.",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой новостную статью, которая освещает проблему в сфере робототехники, но не содержит конкретных технологий или проектов."
+        }
+    },
+    {
+        "id": "8987441",
+        "title": "Uber Opening Robotics Research Facility in Pittsburgh to Build Self-Driving Cars",
+        "url": "http://techcrunch.com/2015/02/02/uber-opening-robotics-research-facility-in-pittsburgh-to-build-self-driving-cars/",
+        "score": 263,
+        "by": "foobarqux",
+        "description": "",
+        "analysis": {
+            "summary": "Uber открывает исследовательский центр в Питтсбурге для разработки технологий самоуправляемых автомобилей.",
+            "technologies": "Неизвестно",
+            "usefulness": "Повышение автономности и безопасности транспортных средств.",
+            "category": "Реальный проект",
+            "score": 2,
+            "reason": "Новость о создании центра для разработки самоуправляемых автомобилей, что является важным шагом в развитии робототехники, но сама новость не содержит подробностей о технологиях или результатах."
+        }
+    },
+    {
+        "id": "45418261",
+        "title": "iRobot Founder: Don't Believe the AI and Robotics Hype",
+        "url": "https://crazystupidtech.com/2025/09/29/irobot-founder-dont-believe-the-ai-robotics-hype/",
+        "score": 259,
+        "by": "herbertl",
+        "description": "",
+        "analysis": {
+            "summary": "Публикация представляет собой интервью с основателем iRobot, в котором он критикует преувеличенные ожидания от искусственного интеллекта и робототехники.",
+            "technologies": "Неизвестно",
+            "usefulness": "Публикация может быть полезна для понимания мнения эксперта о текущем состоянии и перспективах развития отрасли.",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой интервью, которое не является конкретным проектом или разработкой, а скорее общую оценку состояния отрасли."
+        }
+    },
+    {
+        "id": "13874559",
+        "title": "BeagleBone Blue – A complete, Linux-enabled robotics computer",
+        "url": "https://beagleboard.org/blue",
+        "score": 257,
+        "by": "jeshwanth",
+        "description": "",
+        "analysis": {
+            "summary": "Публикация о BeagleBone Blue, который представляет собой полноценный компьютер с поддержкой Linux для робототехники.",
+            "technologies": "BeagleBone, Linux",
+            "usefulness": "Полезен для разработчиков робототехники, которые нуждаются в мощном и гибком устройстве с поддержкой Linux.",
+            "category": "Реальный проект",
+            "score": 5,
+            "reason": "Публикация описывает реальный проект, который может быть использован в разработке робототехнических систем."
+        }
+    },
+    {
+        "id": "6847218",
+        "title": "Google Acquires Seven Robot Companies, Wants Big Role in Robotics",
+        "url": "http://spectrum.ieee.org/automaton/robotics/industrial-robots/google-acquisition-seven-robotics-companies",
+        "score": 244,
+        "by": "eguizzo",
+        "description": "",
+        "analysis": {
+            "summary": "Google приобрело семь компаний в области робототехники, намереваясь занять значительную роль в этой сфере.",
+            "technologies": "Неизвестно",
+            "usefulness": "Потенциально полезно для развития технологий в области робототехники и искусственного интеллекта.",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой новость о приобретении компаний, что может быть интересно для отрасли, но не содержит детальной информации о технологиях или конкретных проектах."
+        }
+    },
+    {
+        "id": "19191750",
+        "title": "Underactuated Robotics",
+        "url": "http://underactuated.csail.mit.edu/underactuated.html",
+        "score": 242,
+        "by": "jeffreyrogers",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации 'Underactuated Robotics' не предоставляет достаточной информации для краткого описания содержания.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Название",
+            "score": 1,
+            "reason": "Название не содержит достаточной информации для анализа и классификации публикации."
+        }
+    },
+    {
+        "id": "41600177",
+        "title": "Openpilot – Operating system for robotics",
+        "url": "https://github.com/commaai/openpilot",
+        "score": 241,
+        "by": "punnerud",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации не предоставляет достаточной информации для составления краткого описания.",
+            "technologies": "Неизвестно",
+            "usefulness": "Неизвестно",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Недостаточно информации для более точной оценки и классификации."
+        }
+    },
+    {
+        "id": "50074869",
+        "title": "Gemini 4 Argon for Robotics",
+        "url": "https://developers.googleblog.com/gemini-4-argon-for-robotics/",
+        "score": 235,
+        "by": "xnx",
+        "description": "Main thread: <i>Gemini 4 Argon</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50073879\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50073879</a>",
+        "analysis": {
+            "summary": "Публикация о проекте Gemini 4 Argon, который представляет собой робота, разработанный для различных задач.",
+            "technologies": "Неизвестно",
+            "usefulness": "Чем полезен проект не указан в описании.",
+            "category": "Реальный проект",
+            "score": 1,
+            "reason": "Информация о проекте минимальна, не указано, чем он полезен или какие технологии используются."
+        }
+    },
+    {
+        "id": "48750989",
+        "title": "Weave Robotics launches Isaac 1, a $7,999 home robot with Fall 2026 deliveries",
+        "url": "https://www.weaverobotics.com/isaac-1",
+        "score": 234,
+        "by": "ryanmerket",
+        "description": "<a href=\"https:&#x2F;&#x2F;runtimewire.com&#x2F;article&#x2F;weave-robotics-isaac-1-home-robot-launch\" rel=\"nofollow\">https:&#x2F;&#x2F;runtimewire.com&#x2F;article&#x2F;weave-robotics-isaac-1-home-...</a>",
+        "analysis": {
+            "summary": "Weave Robotics запустила Isaac 1, домашнего робота стоимостью 7999 долларов, с ожидаемыми поставками осенью 2026 года.",
+            "technologies": "Неизвестно",
+            "usefulness": "Робот предназначен для домашнего использования, что может быть полезно для людей, ищущих помощи в повседневных задачах.",
+            "category": "Новость",
+            "score": 2,
+            "reason": "Публикация представляет собой новость о запуске продукта, без подробной информации о технологиях или полезности проекта."
+        }
+    },
+    {
+        "id": "14278577",
+        "title": "ODrive Project – Using inexpensive brushless motors in high performance robotics",
+        "url": "https://odriverobotics.com/",
+        "score": 234,
+        "by": "madcowswe",
+        "description": "",
+        "analysis": {
+            "summary": "Публикация о проекте ODrive, который предлагает использовать недорогие бесконтактные моторы в высокопроизводительных робототехнических системах.",
+            "technologies": "ODrive / бесконтактные моторы",
+            "usefulness": "Полезен для разработчиков и инженеров, которые хотят использовать недорогие моторы в высокопроизводительных робототехнических проектах.",
+            "category": "Реальный проект",
+            "score": 4,
+            "reason": "Инженерная разработка, которая может быть полезна для разработчиков робототехники."
+        }
+    },
+    {
+        "id": "42457213",
+        "title": "Genesis – a generative physics engine for general-purpose robotics",
+        "url": "https://genesis-world.readthedocs.io/en/latest/",
+        "score": 233,
+        "by": "tomp",
+        "description": "",
+        "analysis": {
+            "summary": "Название публикации указывает на наличие генеративного физического движка для общей робототехники, но отсутствует подробное описание содержания.",
+            "technologies": "Неизвестно",
+            "usefulness": "Чем полезен проект",
+            "category": "Исследование / Реальный проект",
+            "score": 3,
+            "reason": "Отсутствие подробного описания делает оценку проекта затруднительной, но название указывает на интересное направление в робототехнике."
+        }
+    },
+    {
+        "id": "12345806",
+        "title": "Google Brain releases two large datasets for robotics research",
+        "url": "https://plus.google.com/+VincentVanhoucke/posts/8T7DSJhGY3u",
+        "score": 230,
+        "by": "hurrycane",
+        "description": "",
+        "analysis": {
+            "summary": "Google Brain выпустил два больших набора данных для исследований в области робототехники.",
+            "technologies": "Неизвестно",
+            "usefulness": "Полезен для исследователей и разработчиков в области робототехники, так как предоставляет большие объемы данных для обучения алгоритмов и моделей.",
+            "category": "Реальный проект / Исследование",
+            "score": 3,
+            "reason": "Публикация описывает выпуск ресурсов для исследований, что полезно для специалистов в области робототехники, но не содержит конкретной инженерной разработки или подробного описания проекта."
+        }
+    }
+]

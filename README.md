@@ -1,4 +1,4 @@
-﻿# Robotic Scout
+# Robotic Scout
 
 AI-powered robotics project discovery and analysis tool.
 
